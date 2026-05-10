@@ -6,24 +6,24 @@ Step-by-step plan for a **pure frontend** showcase: a **clean, modern, tech-focu
 
 ## 1. Goals and constraints
 
-| Area | Requirement |
-|------|-------------|
-| Scope | Frontend only; no API, no server-side persistence |
-| Shell | **3-tab** layout; each tab showcases **one** self-contained feature |
-| Visual | **Clean and modern**: restrained palette, clear hierarchy, generous spacing, subtle motion, strong typography |
+| Area         | Requirement                                                                                                                        |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Scope        | Frontend only; no API, no server-side persistence                                                                                  |
+| Shell        | **3-tab** layout; each tab showcases **one** self-contained feature                                                                |
+| Visual       | **Clean and modern**: restrained palette, clear hierarchy, generous spacing, subtle motion, strong typography                      |
 | Independence | Features do not share business logic; shared layer is shell, design tokens, and small utilities (e.g. safe `localStorage` helpers) |
 
 ---
 
 ## 2. Locked technical decisions
 
-| Topic | Decision | Rationale |
-|--------|-----------|-----------|
-| **Framework** | **React 18+** with **Vite** and **TypeScript** | Industry default for component UIs, excellent Vite integration, typed props/state for three distinct features, easy hiring/portfolio signal |
-| **Styling** | **Tailwind CSS** | Fast iteration, consistent spacing scale, easy responsive and dark/neutral themes, keeps JSX uncluttered with utility-first patterns |
-| **Tab 3 selection** | **No persistence** | Chosen booking slot lives in **React state only**; full reset on page refresh (schedule and booked seeds may regenerate identically, but **selection is cleared**) |
-| **Hosting** | **Vercel** | Deploy as standard **Vite static build** (`vite build` → `dist/`). Default **root** URL; no custom `base` path unless the repo later requires it |
-| **Branding** | **Fictional names only** | No real agency logo slots required; invented product copy for all three tabs |
+| Topic               | Decision                                       | Rationale                                                                                                                                                          |
+| ------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Framework**       | **React 18+** with **Vite** and **TypeScript** | Industry default for component UIs, excellent Vite integration, typed props/state for three distinct features, easy hiring/portfolio signal                        |
+| **Styling**         | **Tailwind CSS**                               | Fast iteration, consistent spacing scale, easy responsive and dark/neutral themes, keeps JSX uncluttered with utility-first patterns                               |
+| **Tab 3 selection** | **No persistence**                             | Chosen booking slot lives in **React state only**; full reset on page refresh (schedule and booked seeds may regenerate identically, but **selection is cleared**) |
+| **Hosting**         | **Vercel**                                     | Deploy as standard **Vite static build** (`vite build` → `dist/`). Default **root** URL; no custom `base` path unless the repo later requires it                   |
+| **Branding**        | **Fictional names only**                       | No real agency logo slots required; invented product copy for all three tabs                                                                                       |
 
 **Supporting libraries**
 
@@ -78,12 +78,12 @@ Dummy product: **PingLoop** (fictional consumer comms / messaging-style app). Co
 
 - **≥4 categories**, e.g.:
 
-  | Id | Label | Notes |
-  |----|--------|--------|
-  | `essential` | Essential | Always allowed; UI read-only |
-  | `analytics` | Analytics | Toggle |
-  | `marketing` | Marketing | Toggle |
-  | `personalization` | Personalization | Toggle |
+  | Id                | Label           | Notes                        |
+  | ----------------- | --------------- | ---------------------------- |
+  | `essential`       | Essential       | Always allowed; UI read-only |
+  | `analytics`       | Analytics       | Toggle                       |
+  | `marketing`       | Marketing       | Toggle                       |
+  | `personalization` | Personalization | Toggle                       |
 
 - Non-essential: `accepted` | `rejected` per category, updated **independently** in customize mode.
 - **Customize**: Expands or navigates to granular controls (same state).
@@ -162,13 +162,13 @@ Dummy: **NexusSeed Protocol**—fictional early-stage project teaser. Public tea
 
 ## 8. Cross-cutting implementation
 
-| Topic | Plan |
-|--------|------|
-| **Storage keys** | Prefix `triad-` + feature + `v1` |
-| **Errors** | `try/catch` on `JSON.parse`; never crash on bad storage |
-| **Vercel** | `build` = `vite build`, `output` = `dist`, SPA fallback if using client-side routing later (default Vite template works) |
-| **Env** | No secrets; no `.env` required for MVP |
-| **README** (when building) | Scripts, stack, how to verify Sydney behaviour |
+| Topic                      | Plan                                                                                                                     |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| **Storage keys**           | Prefix `triad-` + feature + `v1`                                                                                         |
+| **Errors**                 | `try/catch` on `JSON.parse`; never crash on bad storage                                                                  |
+| **Vercel**                 | `build` = `vite build`, `output` = `dist`, SPA fallback if using client-side routing later (default Vite template works) |
+| **Env**                    | No secrets; no `.env` required for MVP                                                                                   |
+| **README** (when building) | Scripts, stack, how to verify Sydney behaviour                                                                           |
 
 ---
 
@@ -185,12 +185,12 @@ Dummy: **NexusSeed Protocol**—fictional early-stage project teaser. Public tea
 
 ## 10. Definition of done
 
-| Tab | Criteria |
-|-----|----------|
-| **1** | ≥4 categories; accept / reject / customize; independent category state; clear allowed status; `localStorage` persist + hydrate |
-| **2** | Code entry; one valid code; unlock dummy content; wrong code shows error; unlock persists across refresh |
-| **3** | ≥3 days with slots; booked vs available; cannot select booked; CTA reflects selection; Sydney-only; 60-day max; **no** selection persistence (refresh clears; recommend clear on tab leave) |
-| **Global** | Clean modern UI; fictional branding only; runs on Vercel as static site |
+| Tab        | Criteria                                                                                                                                                                                    |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1**      | ≥4 categories; accept / reject / customize; independent category state; clear allowed status; `localStorage` persist + hydrate                                                              |
+| **2**      | Code entry; one valid code; unlock dummy content; wrong code shows error; unlock persists across refresh                                                                                    |
+| **3**      | ≥3 days with slots; booked vs available; cannot select booked; CTA reflects selection; Sydney-only; 60-day max; **no** selection persistence (refresh clears; recommend clear on tab leave) |
+| **Global** | Clean modern UI; fictional branding only; runs on Vercel as static site                                                                                                                     |
 
 ---
 
@@ -200,22 +200,22 @@ Use this section to tick items as you implement. Copy state: `- [ ]` → `- [x]`
 
 ### Phase A — Project foundation
 
-- [ ] Create Vite **React + TypeScript** project
-- [ ] Add and configure **Tailwind CSS** (content paths, `@tailwind` directives)
-- [ ] Configure **ESLint** + **Prettier** (and editor integration if desired)
-- [ ] Add **date-fns** + **date-fns-tz** (or **Luxon**) for Tab 3
-- [ ] Set `index.html` title and meta description (fictional product)
-- [ ] Add global styles: base font, body background, antialiased text
-- [ ] **Vercel**: confirm `npm run build` output directory is **`dist`** (document in README when added)
+- [x] Create Vite **React + TypeScript** project
+- [x] Add and configure **Tailwind CSS** (content paths, `@tailwind` directives)
+- [x] Configure **ESLint** + **Prettier** (and editor integration if desired)
+- [x] Add **date-fns** + **date-fns-tz** (or **Luxon**) for Tab 3
+- [x] Set `index.html` title and meta description (fictional product)
+- [x] Add global styles: base font, body background, antialiased text
+- [x] **Vercel**: confirm `npm run build` output directory is **`dist`** (document in README when added)
 
 ### Phase B — Application shell
 
-- [ ] Implement `AppShell` (header, subtitle, main area)
-- [ ] Implement accessible **tab list** (three tabs) with keyboard support
-- [ ] Wire `activeTab` state and render correct panel
-- [ ] **Unmount** inactive feature tabs (or explicitly reset Tab 3 when hidden—document choice in code)
-- [ ] Responsive: tabs and content usable on narrow viewports
-- [ ] Visual polish: focus rings, hover states, active tab styling
+- [x] Implement `AppShell` (header, subtitle, main area)
+- [x] Implement accessible **tab list** (three tabs) with keyboard support
+- [x] Wire `activeTab` state and render correct panel
+- [x] **Unmount** inactive feature tabs (or explicitly reset Tab 3 when hidden—document choice in code)
+- [x] Responsive: tabs and content usable on narrow viewports
+- [x] Visual polish: focus rings, hover states, active tab styling
 
 ### Phase C — Tab 1: Consent (PingLoop)
 
@@ -257,4 +257,4 @@ Use this section to tick items as you implement. Copy state: `- [ ]` → `- [x]`
 
 ---
 
-*Status: planning document only — implementation tracked via **§11** checklist.*
+_Implementation tracked via **§11** checklist. Phases A–B foundation and shell are in place._
