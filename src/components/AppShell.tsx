@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { TabId } from '../types/tab'
 import { BookPanelPlaceholder } from '../features/book/BookPanelPlaceholder'
-import { ConsentPanelPlaceholder } from '../features/consent/ConsentPanelPlaceholder'
+import { ConsentPanel } from '../features/consent/ConsentPanel'
 import { GatePanelPlaceholder } from '../features/gate/GatePanelPlaceholder'
 import { Container } from './Container'
 import { FeatureTabList } from './FeatureTabList'
@@ -14,7 +14,7 @@ import { FeatureTabList } from './FeatureTabList'
 function ActiveFeaturePanel({ tab }: { tab: TabId }) {
   switch (tab) {
     case 'consent':
-      return <ConsentPanelPlaceholder />
+      return <ConsentPanel />
     case 'gate':
       return <GatePanelPlaceholder />
     case 'book':

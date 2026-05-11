@@ -219,13 +219,13 @@ Use this section to tick items as you implement. Copy state: `- [ ]` → `- [x]`
 
 ### Phase C — Tab 1: Consent (PingLoop)
 
-- [ ] Define consent types and default state
-- [ ] Implement **Accept all** / **Reject non-essential** / **Customize**
-- [ ] Per-category toggles when customizing (independent updates)
-- [ ] **Status summary** (“currently allowed …”)
-- [ ] `localStorage` save on relevant changes (debounce optional)
-- [ ] Hydration on mount with validation + fallback
-- [ ] Demo-only disclaimer copy
+- [x] Define consent types and default state
+- [x] Implement **Accept all** / **Reject non-essential** / **Customize**
+- [x] Per-category toggles when customizing (independent updates)
+- [x] **Status summary** (“currently allowed …”)
+- [x] `localStorage` save on relevant changes (debounce optional)
+- [x] Hydration on mount with validation + fallback
+- [x] Demo-only disclaimer copy
 
 ### Phase D — Tab 2: Gated access (NexusSeed)
 
