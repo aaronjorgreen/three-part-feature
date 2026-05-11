@@ -229,12 +229,12 @@ Use this section to tick items as you implement. Copy state: `- [ ]` → `- [x]`
 
 ### Phase D — Tab 2: Gated access (NexusSeed)
 
-- [ ] Public **teaser** layout (headline, dummy copy, disclaimer)
-- [ ] **Access code** input + submit + trim/normalize policy
-- [ ] Compare against **one** code from in-code list; show error on failure
-- [ ] On success: reveal **insider** dummy content; persist unlock in **`localStorage`**
-- [ ] On app load: restore unlocked UI from **`localStorage`**
-- [ ] Locked vs unlocked visual states
+- [x] Public **teaser** layout (headline, dummy copy, disclaimer)
+- [x] **Access code** input + submit + trim/normalize policy
+- [x] Compare against **one** code from in-code list; show error on failure
+- [x] On success: reveal **insider** dummy content; persist unlock in **`localStorage`**
+- [x] On app load: restore unlocked UI from **`localStorage`**
+- [x] Locked vs unlocked visual states
 
 ### Phase E — Tab 3: Booking (Harbourline Pilates)
 
@@ -257,4 +257,4 @@ Use this section to tick items as you implement. Copy state: `- [ ]` → `- [x]`
 
 ---
 
-_Implementation tracked via **§11** checklist. Phases A–B foundation and shell are in place._
+_Implementation tracked via **§11** checklist. Phases A–D (through NexusSeed gate) are in place. Tracking: GitHub issue [#6](https://github.com/aaronjorgreen/three-part-feature/issues/6)._
