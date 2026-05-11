@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { TabId } from '../types/tab'
-import { BookPanelPlaceholder } from '../features/book/BookPanelPlaceholder'
+import { BookPanel } from '../features/book/BookPanel'
 import { ConsentPanel } from '../features/consent/ConsentPanel'
 import { GatePanel } from '../features/gate/GatePanel'
 import { Container } from './Container'
@@ -18,7 +18,7 @@ function ActiveFeaturePanel({ tab }: { tab: TabId }) {
     case 'gate':
       return <GatePanel />
     case 'book':
-      return <BookPanelPlaceholder />
+      return <BookPanel />
   }
 }
 

@@ -282,9 +282,8 @@ export function ConsentPanel() {
               Category controls
             </h3>
             <p className="mt-1 text-sm text-slate-600">
-              {acceptedNonEssentialCount} of{' '}
-              {NON_ESSENTIAL_CATEGORY_IDS.length} optional categories are
-              currently allowed.
+              {acceptedNonEssentialCount} of {NON_ESSENTIAL_CATEGORY_IDS.length}{' '}
+              optional categories are currently allowed.
             </p>
           </div>
         </div>
@@ -304,8 +303,8 @@ export function ConsentPanel() {
       </div>
 
       <p className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-xs leading-relaxed text-slate-500">
-        Demo-only consent experience for product UI exploration. It is not
-        legal advice and should not be used as a compliance template.
+        Demo-only consent experience for product UI exploration. It is not legal
+        advice and should not be used as a compliance template.
       </p>
     </div>
   )

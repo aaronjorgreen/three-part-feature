@@ -55,12 +55,12 @@ This document defines how we use GitHub Issues in this repository. Everyone cont
 
 ## Summary checklist
 
-| Practice | Requirement |
-|----------|-------------|
-| Track meaningful work | Parent issue exists |
-| Break down large work | Sub-issues (or linked children) with clear scope |
-| Labels | At least one on every issue |
-| During work | Comments and links when scope or status changes |
-| When done | Sub-issues closed, then parent; PRs linked; acceptance criteria satisfied |
+| Practice              | Requirement                                                               |
+| --------------------- | ------------------------------------------------------------------------- |
+| Track meaningful work | Parent issue exists                                                       |
+| Break down large work | Sub-issues (or linked children) with clear scope                          |
+| Labels                | At least one on every issue                                               |
+| During work           | Comments and links when scope or status changes                           |
+| When done             | Sub-issues closed, then parent; PRs linked; acceptance criteria satisfied |
 
 Following this guide keeps the backlog honest, makes releases and retrospectives easier, and reduces “tribal knowledge” trapped only in chat or PR threads.

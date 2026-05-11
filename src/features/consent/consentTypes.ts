@@ -42,7 +42,8 @@ export const CONSENT_CATEGORIES: ConsentCategory[] = [
   {
     id: 'personalization',
     label: 'Personalization',
-    description: 'Adapts product tips and communication defaults to user habits.',
+    description:
+      'Adapts product tips and communication defaults to user habits.',
     examples: 'Suggested channels, reminder timing, saved content themes',
   },
 ]
